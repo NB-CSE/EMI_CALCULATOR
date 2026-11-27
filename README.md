@@ -1,6 +1,11 @@
 # Loan EMI Calculator
 
+[![CI Verification](https://github.com/NB-CSE/EMI_CALCULATOR/actions/workflows/ci.yml/badge.svg)](https://github.com/NB-CSE/EMI_CALCULATOR/actions/workflows/ci.yml)
+[![GitHub Pages](https://github.com/NB-CSE/EMI_CALCULATOR/actions/workflows/deploy.yml/badge.svg)](https://nb-cse.github.io/EMI_CALCULATOR/)
+
 A simple, accurate, and interactive Loan EMI Calculator implemented in C++ and Python. It calculates monthly installments (EMI), total interest payable, and total loan repayment using the standard reducing-balance loan formula.
+
+👉 **Live Web App:** **[https://nb-cse.github.io/EMI_CALCULATOR/](https://nb-cse.github.io/EMI_CALCULATOR/)**
 
 ---
 

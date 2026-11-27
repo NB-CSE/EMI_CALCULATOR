@@ -1,0 +1,33 @@
+name: CI Verification
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Python Unit Tests
+        run: |
+          python -m unittest discover tests
+
+      - name: Compile and Run C++ Tests
+        run: |
+          g++ -std=c++17 -I./include src/calculator.cpp src/validator.cpp src/formatter.cpp tests/test_calculator.cpp -o test_runner
+          ./test_runner
+
+      - name: Compile C++ Main Binary
+        run: |
+          g++ -std=c++17 -Wall -Wextra -O2 main.cpp -o emi_calc

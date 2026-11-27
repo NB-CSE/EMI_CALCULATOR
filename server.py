@@ -7,7 +7,7 @@ from loanease.calculator import LoanInput, TenureUnit, calculate_loan_summary
 from loanease.formatter import format_currency
 
 PORT = 8080
-WEB_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "web")
+WEB_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
 class LoanEaseHandler(http.server.SimpleHTTPRequestHandler):
