@@ -1,0 +1,13 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE & Editor folders
+.vscode/
+.idea/
+.vs/
